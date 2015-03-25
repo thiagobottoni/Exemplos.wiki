@@ -1,0 +1,3 @@
+# **Descrição dos Exemplos de GEL scripts desde repositório.**
+
+**CopiarAtributosEntreObjetosCustom.xml >>>** Em certas ocasiões em processos do CA Clarity PPM, podemos optar por criar GEL scripts que copiam atributos entre objetos ao invés de usar mapping para conversão destes objetos. Este GEL script pode servir como referência para estas ocasiões. Neste exemplo, o script copia atributos de um sub objeto (filho do objeto PROJETO) chamado Log Book e cria um registro de um objeto master chamado Lessons Learned.
