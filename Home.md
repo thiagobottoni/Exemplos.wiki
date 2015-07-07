@@ -6,5 +6,7 @@
 
 **NSQL Queries/Ideia por Tipo.nsql >>>** Consulta para ser usada em portlets gráficos no CA Clarity PPM. Consiste na contagem de demandas agrupadas por **tipo** e com alguns filtros que podem ser usados tanto em portlets de filtro por página quanto em filtros do próprio portlet gráfico.
 
+**NSQL Queries/Ideia por Cliente.nsql >>>** Consulta para ser usada em portlets gráficos no CA Clarity PPM. Consiste na contagem de demandas agrupadas por **cliente** (objeto não nativo) e com alguns filtros que podem ser usados tanto em portlets de filtro por página quanto em filtros do próprio portlet gráfico.
+
 ***
 Para mais dicas, exemplos e informações sobre CA Clarity PPM e outras ferramentas: [CAFETIRIA](https://cafetiria.wordpress.com/)
