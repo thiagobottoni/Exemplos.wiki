@@ -10,5 +10,7 @@
 
 **NSQL Queries/Lista de Demandas para Drill Down.sql >>>** Consulta para ser usada em portlets de lista (grid) como drill down. Consiste na listagem de demandas cujo tipo obedeça o parâmetro recebido pela URL da página do Clarity PPM. [[+]Mais...](https://cafetiria.wordpress.com/2015/07/23/exemplos-de-consultas-nsql-para-o-ca-clarity-ppm/)
 
+**SQL Queries/Stakeholders.sql >>>** Retorna os patrocinadores do projeto: Gerente de Projetos (Project Manager), Gerente do PMO (Project Management Office), Dono do Negócio (Business Owner) e Gerente de Finanças e Governança (Finance and Governance).
+
 ***
 Para mais dicas, exemplos e informações sobre CA Clarity PPM e outras ferramentas: [CAFETIRIA](https://cafetiria.wordpress.com/)
